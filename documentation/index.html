@@ -1,0 +1,1930 @@
+
+<!DOCTYPE HTML>
+<html lang="zh-hans" >
+    <head>
+        <meta charset="UTF-8">
+        <title>API 概览 · Tradevest API 文档（中文版）</title>
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta name="description" content="">
+        <meta name="generator" content="HonKit 6.1.6">
+        
+        
+        
+    
+    <link rel="stylesheet" href="../gitbook/style.css">
+
+    
+            
+                
+                <link rel="stylesheet" href="../gitbook/@honkit/honkit-plugin-highlight/website.css">
+                
+            
+                
+                <link rel="stylesheet" href="../gitbook/gitbook-plugin-search/search.css">
+                
+            
+                
+                <link rel="stylesheet" href="../gitbook/@honkit/honkit-plugin-fontsettings/website.css">
+                
+            
+        
+
+    
+
+    
+        
+    
+        
+    
+        
+    
+        
+    
+        
+    
+        
+    
+
+        
+    
+    
+    <meta name="HandheldFriendly" content="true"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black">
+    <link rel="apple-touch-icon-precomposed" sizes="152x152" href="../gitbook/images/apple-touch-icon-precomposed-152.png">
+    <link rel="shortcut icon" href="../gitbook/images/favicon.ico" type="image/x-icon">
+
+    
+    <link rel="next" href="authentication.html" />
+    
+    
+    <link rel="prev" href="../" />
+    
+
+    </head>
+    <body>
+        
+<div class="book honkit-cloak">
+    <div class="book-summary">
+        
+            
+<div id="book-search-input" role="search">
+    <input type="text" placeholder="输入并搜索" />
+</div>
+
+            
+                <nav role="navigation">
+                
+
+
+<ul class="summary">
+    
+    
+    
+        
+        <li>
+            <a href="https://tradevest.ai/" target="_blank" class="custom-link">Tradevest 官网</a>
+        </li>
+    
+        
+        <li>
+            <a href="https://docs.tradevest.ai/" target="_blank" class="custom-link">英文原版</a>
+        </li>
+    
+    
+
+    
+    <li class="divider"></li>
+    
+
+    
+        
+        
+    
+        <li class="chapter " data-level="1.1" data-path="../">
+            
+                <a href="../">
+            
+                    
+                    首页
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+    
+        
+        <li class="header">文档指南</li>
+        
+        
+    
+        <li class="chapter active" data-level="2.1" data-path="./">
+            
+                <a href="./">
+            
+                    
+                    API 概览
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="2.2" data-path="authentication.html">
+            
+                <a href="authentication.html">
+            
+                    
+                    合作伙伴 API 认证
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="2.3" data-path="user-management.html">
+            
+                <a href="user-management.html">
+            
+                    
+                    用户管理
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="2.4" data-path="entity-role-management/">
+            
+                <a href="entity-role-management/">
+            
+                    
+                    实体与角色管理
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="2.4.1" data-path="entity-role-management/beneficial-owner-create.html">
+            
+                <a href="entity-role-management/beneficial-owner-create.html">
+            
+                    
+                    受益所有人创建流程
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="2.4.2" data-path="entity-role-management/beneficial-owner-update.html">
+            
+                <a href="entity-role-management/beneficial-owner-update.html">
+            
+                    
+                    受益所有人更新流程
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="2.4.3" data-path="entity-role-management/legal-entity-create.html">
+            
+                <a href="entity-role-management/legal-entity-create.html">
+            
+                    
+                    法律实体创建流程
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="2.4.4" data-path="entity-role-management/legal-entity-management.html">
+            
+                <a href="entity-role-management/legal-entity-management.html">
+            
+                    
+                    法律实体管理
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="2.4.5" data-path="entity-role-management/legal-entity-update.html">
+            
+                <a href="entity-role-management/legal-entity-update.html">
+            
+                    
+                    法律实体更新流程
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="2.4.6" data-path="entity-role-management/legal-representative-create.html">
+            
+                <a href="entity-role-management/legal-representative-create.html">
+            
+                    
+                    法定代表人创建流程
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="2.4.7" data-path="entity-role-management/natural-person-create.html">
+            
+                <a href="entity-role-management/natural-person-create.html">
+            
+                    
+                    自然人创建流程
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="2.4.8" data-path="entity-role-management/natural-person-update.html">
+            
+                <a href="entity-role-management/natural-person-update.html">
+            
+                    
+                    自然人更新流程
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="2.4.9" data-path="entity-role-management/proxy-create.html">
+            
+                <a href="entity-role-management/proxy-create.html">
+            
+                    
+                    代理人创建流程
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="2.4.10" data-path="entity-role-management/proxy-update.html">
+            
+                <a href="entity-role-management/proxy-update.html">
+            
+                    
+                    代理人更新流程
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="2.4.11" data-path="entity-role-management/natural-person-management.html">
+            
+                <a href="entity-role-management/natural-person-management.html">
+            
+                    
+                    自然人管理
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="2.4.12" data-path="entity-role-management/roles-management.html">
+            
+                <a href="entity-role-management/roles-management.html">
+            
+                    
+                    角色管理
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="2.4.13" data-path="entity-role-management/document-management.html">
+            
+                <a href="entity-role-management/document-management.html">
+            
+                    
+                    文档管理
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="2.4.14" data-path="entity-role-management/onboarding.html">
+            
+                <a href="entity-role-management/onboarding.html">
+            
+                    
+                    开户（Onboarding）
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="2.4.15" data-path="entity-role-management/offboarding.html">
+            
+                <a href="entity-role-management/offboarding.html">
+            
+                    
+                    销户（Offboarding）
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="2.5" data-path="partner-webhooks.html">
+            
+                <a href="partner-webhooks.html">
+            
+                    
+                    合作伙伴 Webhooks
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="2.6" data-path="status-codes.html">
+            
+                <a href="status-codes.html">
+            
+                    
+                    金融操作状态码
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="2.7" data-path="prices.html">
+            
+                <a href="prices.html">
+            
+                    
+                    价格
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+    
+        
+        <li class="header">WebSockets</li>
+        
+        
+    
+        <li class="chapter " data-level="3.1" data-path="../websockets/websocket-prices/">
+            
+                <a href="../websockets/websocket-prices/">
+            
+                    
+                    WebSocket 价格
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="3.1.1" data-path="../websockets/websocket-prices/prices.html">
+            
+                <a href="../websockets/websocket-prices/prices.html">
+            
+                    
+                    价格
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="3.1.2" data-path="../websockets/websocket-prices/schemas.html">
+            
+                <a href="../websockets/websocket-prices/schemas.html">
+            
+                    
+                    Schemas
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+
+    
+        
+        <li class="header">API 参考</li>
+        
+        
+    
+        <li class="chapter " data-level="4.1" data-path="../api-reference/authorization/">
+            
+                <a href="../api-reference/authorization/">
+            
+                    
+                    授权
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="4.1.1" data-path="../api-reference/authorization/schemas.html">
+            
+                <a href="../api-reference/authorization/schemas.html">
+            
+                    
+                    Schemas
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="4.2" data-path="../api-reference/user-management/">
+            
+                <a href="../api-reference/user-management/">
+            
+                    
+                    用户管理
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="4.2.1" data-path="../api-reference/user-management/users.html">
+            
+                <a href="../api-reference/user-management/users.html">
+            
+                    
+                    用户
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="4.2.2" data-path="../api-reference/user-management/schemas.html">
+            
+                <a href="../api-reference/user-management/schemas.html">
+            
+                    
+                    Schemas
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="4.3" data-path="../api-reference/entities/">
+            
+                <a href="../api-reference/entities/">
+            
+                    
+                    实体
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="4.3.1" data-path="../api-reference/entities/natural-persons-directory/">
+            
+                <a href="../api-reference/entities/natural-persons-directory/">
+            
+                    
+                    自然人目录
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="4.3.1.1" data-path="../api-reference/entities/natural-persons-directory/natural-persons.html">
+            
+                <a href="../api-reference/entities/natural-persons-directory/natural-persons.html">
+            
+                    
+                    自然人
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="4.3.1.2" data-path="../api-reference/entities/natural-persons-directory/identification.html">
+            
+                <a href="../api-reference/entities/natural-persons-directory/identification.html">
+            
+                    
+                    身份识别
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="4.3.1.3" data-path="../api-reference/entities/natural-persons-directory/trading-profiles.html">
+            
+                <a href="../api-reference/entities/natural-persons-directory/trading-profiles.html">
+            
+                    
+                    交易资料
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="4.3.1.4" data-path="../api-reference/entities/natural-persons-directory/appropriateness-test.html">
+            
+                <a href="../api-reference/entities/natural-persons-directory/appropriateness-test.html">
+            
+                    
+                    适当性测试
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="4.3.2" data-path="../api-reference/entities/joint-persons.html">
+            
+                <a href="../api-reference/entities/joint-persons.html">
+            
+                    
+                    联名账户
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="4.3.3" data-path="../api-reference/entities/legal-entities.html">
+            
+                <a href="../api-reference/entities/legal-entities.html">
+            
+                    
+                    法律实体
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="4.3.4" data-path="../api-reference/entities/beneficial-owners.html">
+            
+                <a href="../api-reference/entities/beneficial-owners.html">
+            
+                    
+                    受益所有人
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="4.3.5" data-path="../api-reference/entities/legal-representatives.html">
+            
+                <a href="../api-reference/entities/legal-representatives.html">
+            
+                    
+                    法定代表人
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="4.3.6" data-path="../api-reference/entities/onboardings.html">
+            
+                <a href="../api-reference/entities/onboardings.html">
+            
+                    
+                    开户
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="4.3.7" data-path="../api-reference/entities/general.html">
+            
+                <a href="../api-reference/entities/general.html">
+            
+                    
+                    通用
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="4.3.8" data-path="../api-reference/entities/search-nace-sectors.html">
+            
+                <a href="../api-reference/entities/search-nace-sectors.html">
+            
+                    
+                    搜索 NACE 行业
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="4.3.9" data-path="../api-reference/entities/offboarding.html">
+            
+                <a href="../api-reference/entities/offboarding.html">
+            
+                    
+                    销户
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="4.3.10" data-path="../api-reference/entities/schemas.html">
+            
+                <a href="../api-reference/entities/schemas.html">
+            
+                    
+                    Schemas
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="4.4" data-path="../api-reference/roles/">
+            
+                <a href="../api-reference/roles/">
+            
+                    
+                    角色
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="4.4.1" data-path="../api-reference/roles/customers.html">
+            
+                <a href="../api-reference/roles/customers.html">
+            
+                    
+                    客户
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="4.4.2" data-path="../api-reference/roles/customer-labels.html">
+            
+                <a href="../api-reference/roles/customer-labels.html">
+            
+                    
+                    客户标签
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="4.4.3" data-path="../api-reference/roles/proxies.html">
+            
+                <a href="../api-reference/roles/proxies.html">
+            
+                    
+                    代理人
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="4.4.4" data-path="../api-reference/roles/onboardings.html">
+            
+                <a href="../api-reference/roles/onboardings.html">
+            
+                    
+                    开户
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="4.4.5" data-path="../api-reference/roles/offboarding.html">
+            
+                <a href="../api-reference/roles/offboarding.html">
+            
+                    
+                    销户
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="4.4.6" data-path="../api-reference/roles/schemas.html">
+            
+                <a href="../api-reference/roles/schemas.html">
+            
+                    
+                    Schemas
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="4.5" data-path="../api-reference/documents/">
+            
+                <a href="../api-reference/documents/">
+            
+                    
+                    文档
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="4.5.1" data-path="../api-reference/documents/documents.html">
+            
+                <a href="../api-reference/documents/documents.html">
+            
+                    
+                    文档 v2
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="4.5.2" data-path="../api-reference/documents/schemas.html">
+            
+                <a href="../api-reference/documents/schemas.html">
+            
+                    
+                    Schemas v2
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="4.6" data-path="../api-reference/products/">
+            
+                <a href="../api-reference/products/">
+            
+                    
+                    产品
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="4.6.1" data-path="../api-reference/products/product-definitions.html">
+            
+                <a href="../api-reference/products/product-definitions.html">
+            
+                    
+                    产品定义与费用
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="4.6.2" data-path="../api-reference/products/customer-products.html">
+            
+                <a href="../api-reference/products/customer-products.html">
+            
+                    
+                    客户产品
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="4.6.3" data-path="../api-reference/products/schemas.html">
+            
+                <a href="../api-reference/products/schemas.html">
+            
+                    
+                    Schemas
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="4.7" data-path="../api-reference/taxes/">
+            
+                <a href="../api-reference/taxes/">
+            
+                    
+                    税务
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="4.7.1" data-path="../api-reference/taxes/information.html">
+            
+                <a href="../api-reference/taxes/information.html">
+            
+                    
+                    税务信息
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="4.7.2" data-path="../api-reference/taxes/exemption.html">
+            
+                <a href="../api-reference/taxes/exemption.html">
+            
+                    
+                    免税
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="4.7.3" data-path="../api-reference/taxes/schemas.html">
+            
+                <a href="../api-reference/taxes/schemas.html">
+            
+                    
+                    Schemas
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="4.8" data-path="../api-reference/asset-management/">
+            
+                <a href="../api-reference/asset-management/">
+            
+                    
+                    资产管理
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="4.8.1" data-path="../api-reference/asset-management/wawex-tokenized-assets/">
+            
+                <a href="../api-reference/asset-management/wawex-tokenized-assets/">
+            
+                    
+                    WAWEX 代币化资产
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="4.8.1.1" data-path="../api-reference/asset-management/wawex-tokenized-assets/orders.html">
+            
+                <a href="../api-reference/asset-management/wawex-tokenized-assets/orders.html">
+            
+                    
+                    订单
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="4.8.1.2" data-path="../api-reference/asset-management/wawex-tokenized-assets/tokenized-assets.html">
+            
+                <a href="../api-reference/asset-management/wawex-tokenized-assets/tokenized-assets.html">
+            
+                    
+                    代币化资产
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="4.8.2" data-path="../api-reference/asset-management/trading/">
+            
+                <a href="../api-reference/asset-management/trading/">
+            
+                    
+                    交易
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="4.8.2.1" data-path="../api-reference/asset-management/trading/assets.html">
+            
+                <a href="../api-reference/asset-management/trading/assets.html">
+            
+                    
+                    资产
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="4.8.3" data-path="../api-reference/asset-management/digital-assets/">
+            
+                <a href="../api-reference/asset-management/digital-assets/">
+            
+                    
+                    数字资产
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="4.8.3.1" data-path="../api-reference/asset-management/digital-assets/create-order.html">
+            
+                <a href="../api-reference/asset-management/digital-assets/create-order.html">
+            
+                    
+                    创建订单
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="4.8.3.2" data-path="../api-reference/asset-management/digital-assets/assets.html">
+            
+                <a href="../api-reference/asset-management/digital-assets/assets.html">
+            
+                    
+                    资产
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="4.8.3.3" data-path="../api-reference/asset-management/digital-assets/schemas.html">
+            
+                <a href="../api-reference/asset-management/digital-assets/schemas.html">
+            
+                    
+                    Schemas
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="4.9" data-path="../api-reference/transaction-history/">
+            
+                <a href="../api-reference/transaction-history/">
+            
+                    
+                    交易历史
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="4.9.1" data-path="../api-reference/transaction-history/schemas.html">
+            
+                <a href="../api-reference/transaction-history/schemas.html">
+            
+                    
+                    Schemas
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="4.10" data-path="../api-reference/transfers/">
+            
+                <a href="../api-reference/transfers/">
+            
+                    
+                    转账
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="4.10.1" data-path="../api-reference/transfers/transfers.html">
+            
+                <a href="../api-reference/transfers/transfers.html">
+            
+                    
+                    转账操作
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="4.10.2" data-path="../api-reference/transfers/general.html">
+            
+                <a href="../api-reference/transfers/general.html">
+            
+                    
+                    通用
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="4.10.3" data-path="../api-reference/transfers/test-transfer.html">
+            
+                <a href="../api-reference/transfers/test-transfer.html">
+            
+                    
+                    创建入账测试转账
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="4.10.4" data-path="../api-reference/transfers/schemas.html">
+            
+                <a href="../api-reference/transfers/schemas.html">
+            
+                    
+                    Schemas
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="4.11" data-path="../api-reference/partner-documents/">
+            
+                <a href="../api-reference/partner-documents/">
+            
+                    
+                    合作伙伴文档
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="4.11.1" data-path="../api-reference/partner-documents/schemas.html">
+            
+                <a href="../api-reference/partner-documents/schemas.html">
+            
+                    
+                    Schemas
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="4.12" data-path="../api-reference/webhooks/">
+            
+                <a href="../api-reference/webhooks/">
+            
+                    
+                    Webhooks
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="4.12.1" data-path="../api-reference/webhooks/schemas.html">
+            
+                <a href="../api-reference/webhooks/schemas.html">
+            
+                    
+                    Schemas
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="4.13" data-path="../api-reference/changelogs/">
+            
+                <a href="../api-reference/changelogs/">
+            
+                    
+                    变更日志
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="4.13.1" data-path="../api-reference/changelogs/changelogs.html">
+            
+                <a href="../api-reference/changelogs/changelogs.html">
+            
+                    
+                    变更日志 v2
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="4.13.2" data-path="../api-reference/changelogs/schemas.html">
+            
+                <a href="../api-reference/changelogs/schemas.html">
+            
+                    
+                    Schemas v2
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+
+    
+        
+        <li class="header">合作伙伴 API</li>
+        
+        
+    
+        <li class="chapter " data-level="5.1" data-path="../partner-apis/partner-webhooks/">
+            
+                <a href="../partner-apis/partner-webhooks/">
+            
+                    
+                    合作伙伴 Webhooks
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="5.1.1" data-path="../partner-apis/partner-webhooks/schemas.html">
+            
+                <a href="../partner-apis/partner-webhooks/schemas.html">
+            
+                    
+                    Schemas
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+
+    
+        
+        <li class="header">API 使用指南</li>
+        
+        
+    
+        <li class="chapter " data-level="6.1" data-path="../api-guidelines/onboarding/">
+            
+                <a href="../api-guidelines/onboarding/">
+            
+                    
+                    开户指南
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="6.1.1" data-path="../api-guidelines/onboarding/natural-person-ident.html">
+            
+                <a href="../api-guidelines/onboarding/natural-person-ident.html">
+            
+                    
+                    自然人 — Tradevest 身份验证服务
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="6.1.2" data-path="../api-guidelines/onboarding/legal-entity-ident.html">
+            
+                <a href="../api-guidelines/onboarding/legal-entity-ident.html">
+            
+                    
+                    法律实体 — 合作伙伴身份验证服务
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+
+    
+        
+        <li class="header">版本说明</li>
+        
+        
+    
+        <li class="chapter " data-level="7.1" data-path="../release-notes/v1.13.0-test.html">
+            
+                <a href="../release-notes/v1.13.0-test.html">
+            
+                    
+                    v1.13.0（测试环境）
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="7.2" data-path="../release-notes/v1.12.0-live.html">
+            
+                <a href="../release-notes/v1.12.0-live.html">
+            
+                    
+                    v1.12.0（生产环境）
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="7.3" data-path="../release-notes/archive/">
+            
+                <a href="../release-notes/archive/">
+            
+                    
+                    历史版本
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="7.3.1" data-path="../release-notes/archive/v1.11.0-test.html">
+            
+                <a href="../release-notes/archive/v1.11.0-test.html">
+            
+                    
+                    v1.11.0（测试环境）
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="7.3.2" data-path="../release-notes/archive/v1.10.0-test.html">
+            
+                <a href="../release-notes/archive/v1.10.0-test.html">
+            
+                    
+                    v1.10.0（测试环境）
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="7.3.3" data-path="../release-notes/archive/v1.9.0-test.html">
+            
+                <a href="../release-notes/archive/v1.9.0-test.html">
+            
+                    
+                    v1.9.0（测试环境）
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="7.3.4" data-path="../release-notes/archive/v1.8.0-test.html">
+            
+                <a href="../release-notes/archive/v1.8.0-test.html">
+            
+                    
+                    v1.8.0（测试环境）
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="7.3.5" data-path="../release-notes/archive/v1.7.0-test.html">
+            
+                <a href="../release-notes/archive/v1.7.0-test.html">
+            
+                    
+                    v1.7.0（测试环境）
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="7.3.6" data-path="../release-notes/archive/v1.6.0-test.html">
+            
+                <a href="../release-notes/archive/v1.6.0-test.html">
+            
+                    
+                    v1.6.0（测试环境）
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="7.3.7" data-path="../release-notes/archive/v1.5.0-test.html">
+            
+                <a href="../release-notes/archive/v1.5.0-test.html">
+            
+                    
+                    v1.5.0（测试环境）
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="7.3.8" data-path="../release-notes/archive/v1.4.0-test.html">
+            
+                <a href="../release-notes/archive/v1.4.0-test.html">
+            
+                    
+                    v1.4.0（测试环境）
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="7.3.9" data-path="../release-notes/archive/v1.3.0-test.html">
+            
+                <a href="../release-notes/archive/v1.3.0-test.html">
+            
+                    
+                    v1.3.0（测试环境）
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="7.3.10" data-path="../release-notes/archive/v1.2.0-test.html">
+            
+                <a href="../release-notes/archive/v1.2.0-test.html">
+            
+                    
+                    v1.2.0（测试环境）
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="7.3.10.1" data-path="../release-notes/archive/v1.2.0-migration.html">
+            
+                <a href="../release-notes/archive/v1.2.0-migration.html">
+            
+                    
+                    API 迁移指南
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="7.3.10.2" data-path="../release-notes/archive/v1.2.0-refactor.html">
+            
+                <a href="../release-notes/archive/v1.2.0-refactor.html">
+            
+                    
+                    重构详情
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="7.3.11" data-path="../release-notes/archive/v1.1.0-test.html">
+            
+                <a href="../release-notes/archive/v1.1.0-test.html">
+            
+                    
+                    v1.1.0（测试环境）
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="7.3.12" data-path="../release-notes/archive/v1.0.4-live.html">
+            
+                <a href="../release-notes/archive/v1.0.4-live.html">
+            
+                    
+                    v1.0.4（生产环境）
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+
+    
+
+    <li class="divider"></li>
+
+    <li>
+        <a href="https://github.com/honkit/honkit" target="blank" class="gitbook-link">
+            本书使用 HonKit 发布
+        </a>
+    </li>
+</ul>
+
+
+                </nav>
+            
+        
+    </div>
+
+    <div class="book-body">
+        
+            <div class="body-inner">
+                
+                    
+
+<div class="book-header" role="navigation">
+    
+
+    <!-- Title -->
+    <h1>
+        <i class="fa fa-circle-o-notch fa-spin"></i>
+        <a href=".." >API 概览</a>
+    </h1>
+</div>
+
+
+
+
+                    <div class="page-wrapper" tabindex="-1" role="main">
+                        <div class="page-inner">
+                            
+<div id="book-search-results">
+    <div class="search-noresults">
+    
+                                <section class="normal markdown-section">
+                                
+                                <blockquote>
+<p>📖 <strong>原文链接：</strong> <a href="https://docs.tradevest.ai/documentation/readme-1" target="_blank">英文原版</a></p>
+</blockquote>
+<h1 id="api-概览">API 概览</h1>
+<h2 id="api-指南">API 指南</h2>
+<p>我们的 RESTful API 遵循 OpenAPI 3.0 规范，并使用以下命名约定：</p>
+<ul>
+<li><strong>ObjectData</strong>，用于 POST 操作。Schema 将指定哪些字段是必需的。</li>
+<li><strong>Object</strong>，描述实体的完整 schema。包含所有 ObjectData 和 Object 的元数据（例如实体的标识符）。</li>
+<li><strong>ObjectUpdate</strong>，用于执行对象更新的 schema。对象的标识符不在 schema 内，而是作为路径参数传递。</li>
+<li><strong>ObjectResult</strong>，用于封装 POST 操作的结果，通常包含一个字段：新创建的对象实例的 ID。将此值放在对象中可以实现更好的复用。</li>
+<li><strong>Objects</strong>，Object 的数组，带分页。</li>
+<li><strong>Array of Object</strong>，在不需要分页时使用。</li>
+</ul>
+<h2 id="概念">概念</h2>
+<p>API 遵循一些原则和概念，使其易于使用和集成。</p>
+<h3 id="external-ids">External IDs</h3>
+<p>许多对象都有一个名为 <code>externalId</code> 的属性。该字段的主要目的是允许合作伙伴提供他们自己的标识符。在经过多个子供应商的工作流中，拥有一个在整个工作流中可用的标识符是一种良好实践。在不太可能发生的问题解决情况下，这可以节省大量时间。</p>
+<p>该字段的另一个用途是重复检测。某些操作（如资金转账）可能由于网络故障或 bug 而在两个自治系统之间重复。在大多数情况下，此类问题会导致操作被重复执行。在这种情况下，没有唯一字段的操作可能会被重复记账。为防止这种情况发生，<code>externalId</code> 用于检测给定的操作命令是原始的还是重复的。</p>
+<h3 id="允许的数据">允许的数据</h3>
+<p>此环境可用于实时测试，但绝不应使用真实客户数据或任何其他敏感信息。我们将始终在此环境中仅使用合成生成的、一致的数据，并强烈建议在测试或构建集成时不要使用任何真实数据。</p>
+<h3 id="received、invalid-和-rejected-状态">RECEIVED、INVALID 和 REJECTED 状态</h3>
+<p>当平台收到请求时，会根据 API 规范中定义的规则执行静态验证，并根据 external id 属性进行重复检测。如果出现任何问题，请求将被拒绝，返回 Bad Request 或 Conflict 状态码。平台无法执行完整的请求验证（如检查客户 ID 是否有效、客户是否处于活跃状态或是否有足够余额执行操作），因为请求是以异步方式处理的。</p>
+<p>平台在异步处理请求之前，会为合作伙伴创建的实体分配 <code>RECEIVED</code> 状态。<code>RECEIVED</code> 状态在平台边界分配，以帮助跟踪合作伙伴对我们 API 的命令接收情况。在合作伙伴通过 webhook 收到请求已处理的通知之前，创建的实体状态为 <code>RECEIVED</code>。如果请求未通过完整验证，实体状态将变为 <code>INVALID</code>。否则，实体将以 UUID 格式的生成 ID 创建，并分配相关状态（例如：<code>CREATED</code>）。此实体的状态可能会变为 <code>REJECTED</code>，因为对于某些实体，异步处理被分为多个阶段。换句话说，<code>INVALID</code> 状态用于 API 在同步处理请求时会响应客户端错误类 HTTP 状态码的场景。</p>
+<p>上述逻辑仅适用于创建实体。对于更新操作，只有当请求正确且通过完整请求验证时，请求才会更改实体的状态和数据。否则，合作伙伴将通过 webhook 收到更新被拒绝原因的通知，该通知不包含 status 和 modifiedOn，因为实体未被更新。</p>
+<p>状态为 <code>RECEIVED</code> 和 <code>INVALID</code> 的实体最终会从平台中移除。这些实体使用的 external id 不会被移除，也不能被合作伙伴重新使用。</p>
+<h2 id="领域">领域</h2>
+<p>我们的 API 是一个 RESTful API，提供全面的交易相关功能。API 被组织为独立的 OpenAPI 文件，每个文件涵盖一个不同的领域。</p>
+<h3 id="authorization">Authorization</h3>
+<p>Authorization 领域负责提供对 API 的安全访问。它包含用于获取 access token 的 endpoint。</p>
+<h3 id="customers">Customers</h3>
+<p>Customers 领域专注于客户的入驻和管理，以及处理所有客户相关信息，特别是他们的文档。它提供了一个 RESTful API，允许您对不同类型的客户执行操作，包括自然人和法人实体。Customers 领域的主要功能包括：</p>
+<ul>
+<li>检索客户列表或特定客户。</li>
+<li>为自然人和法人实体创建和更新客户档案。</li>
+<li>管理入驻流程，包括启动和检索入驻信息。</li>
+<li>文档管理：根据自然人的角色添加或替换文档。</li>
+<li>自然人身份管理：管理身份证件及相关元数据。</li>
+<li>文档签署：按客户签署条款和条件的接受书。</li>
+</ul>
+<h3 id="webhooks">Webhooks</h3>
+<p>Webhooks 领域提供了用于管理 webhook 的 RESTful API，webhook 是 HTTP 回调，允许您接收应用程序中发生的特定事件的实时通知。此领域允许您为不同的事件类型（如客户和文档通知）创建、检索和删除 webhook。</p>
+<h3 id="trading">Trading</h3>
+<p>Trading 领域专注于下单和检索市场数据等操作。</p>
+<h3 id="products">Products</h3>
+<p>Products 领域包含有关客户产品的信息。它允许您管理和检索与产品相关的数据，例如产品定义和客户产品。</p>
+<h3 id="transactions">Transactions</h3>
+<p>每个金融操作（如转账或订单执行）都会将自身注册为一笔交易。Transaction History 领域包含用于浏览任何金融交易历史记录的 endpoint。</p>
+<h3 id="transfers">Transfers</h3>
+<p>Transfers 领域包含管理和执行通过 SEPA 网络进行的资金转账的所有操作。</p>
+<p>有关每个领域的更多详细信息，请参阅相应的 OpenAPI 文件。</p>
+
+                                
+                                </section>
+                            
+    </div>
+    <div class="search-results">
+        <div class="has-results">
+            
+            <h1 class="search-results-title"><span class='search-results-count'></span> results matching "<span class='search-query'></span>"</h1>
+            <ul class="search-results-list"></ul>
+            
+        </div>
+        <div class="no-results">
+            
+            <h1 class="search-results-title">No results matching "<span class='search-query'></span>"</h1>
+            
+        </div>
+    </div>
+</div>
+
+                        </div>
+                    </div>
+                
+            </div>
+
+            
+                
+                <a href="../" class="navigation navigation-prev " aria-label="Previous page: 首页">
+                    <i class="fa fa-angle-left"></i>
+                </a>
+                
+                
+                <a href="authentication.html" class="navigation navigation-next " aria-label="Next page: 合作伙伴 API 认证">
+                    <i class="fa fa-angle-right"></i>
+                </a>
+                
+            
+        
+    </div>
+
+    <script>
+        var gitbook = gitbook || [];
+        gitbook.push(function() {
+            gitbook.page.hasChanged({"page":{"title":"API 概览","level":"2.1","depth":1,"next":{"title":"合作伙伴 API 认证","level":"2.2","depth":1,"path":"documentation/authentication.md","ref":"documentation/authentication.md","articles":[]},"previous":{"title":"首页","level":"1.1","depth":1,"path":"README.md","ref":"README.md","articles":[]},"dir":"ltr"},"config":{"plugins":[],"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"pluginsConfig":{"highlight":{},"search":{},"lunr":{"maxIndexSize":1000000,"ignoreSpecialCharacters":false},"fontsettings":{"theme":"white","family":"sans","size":2},"theme-default":{"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"showLevel":false}},"theme":"default","pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56},"embedFonts":false},"structure":{"langs":"LANGS.md","readme":"README.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"variables":{},"title":"Tradevest API 文档（中文版）","language":"zh-hans","links":{"sidebar":{"Tradevest 官网":"https://tradevest.ai/","英文原版":"https://docs.tradevest.ai/"}},"gitbook":">=3.2.3","description":"Tradevest 开发者文档中文翻译"},"file":{"path":"documentation/README.md","mtime":"2026-02-19T11:35:27.386Z","type":"markdown"},"gitbook":{"version":"6.1.6","time":"2026-02-19T11:41:57.096Z"},"basePath":"..","book":{"language":""}});
+        });
+    </script>
+</div>
+
+        
+    <noscript>
+        <style>
+            .honkit-cloak {
+                display: block !important;
+            }
+        </style>
+    </noscript>
+    <script>
+        // Restore sidebar state as critical path for prevent layout shift
+        function __init__getSidebarState(defaultValue){
+            var baseKey = "";
+            var key = baseKey + ":sidebar";
+            try {
+                var value = localStorage[key];
+                if (value === undefined) {
+                    return defaultValue;
+                }
+                var parsed = JSON.parse(value);
+                return parsed == null ? defaultValue : parsed;
+            } catch (e) {
+                return defaultValue;
+            }
+        }
+        function __init__restoreLastSidebarState() {
+            var isMobile = window.matchMedia("(max-width: 600px)").matches;
+            if (isMobile) {
+                // Init last state if not mobile
+                return;
+            }
+            var sidebarState = __init__getSidebarState(true);
+            var book = document.querySelector(".book");
+            // Show sidebar if it enabled
+            if (sidebarState && book) {
+                book.classList.add("without-animation", "with-summary");
+            }
+        }
+
+        try {
+            __init__restoreLastSidebarState();
+        } finally {
+            var book = document.querySelector(".book");
+            book.classList.remove("honkit-cloak");
+        }
+    </script>
+    <script src="../gitbook/gitbook.js"></script>
+    <script src="../gitbook/theme.js"></script>
+    
+        
+        <script src="../gitbook/gitbook-plugin-search/search-engine.js"></script>
+        
+    
+        
+        <script src="../gitbook/gitbook-plugin-search/search.js"></script>
+        
+    
+        
+        <script src="../gitbook/gitbook-plugin-lunr/lunr.min.js"></script>
+        
+    
+        
+        <script src="../gitbook/gitbook-plugin-lunr/search-lunr.js"></script>
+        
+    
+        
+        <script src="../gitbook/@honkit/honkit-plugin-fontsettings/fontsettings.js"></script>
+        
+    
+
+    </body>
+</html>
+
