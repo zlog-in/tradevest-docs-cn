@@ -1,0 +1,13 @@
+{
+  "title": "Tradevest API 文档（中文版）",
+  "description": "Tradevest 开发者文档中文翻译",
+  "language": "zh-hans",
+  "gitbook": ">=3.2.3",
+  "links": {
+    "sidebar": {
+      "Tradevest 官网": "https://tradevest.ai/",
+      "英文原版": "https://docs.tradevest.ai/"
+    }
+  },
+  "pluginsConfig": {}
+}
